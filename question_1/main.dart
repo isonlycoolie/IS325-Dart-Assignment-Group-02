@@ -29,5 +29,14 @@ void main() {
   print('');
   print('Total Marks: $total');
   print('Average Marks: ${average.toStringAsFixed(2)}');
+  print('Grade: ${grade(average)}');
   print('Result: ${average >= 50 ? 'PASS' : 'FAIL'}');
+}
+
+String grade(double average) {
+  if (average >= 70) return 'A';
+  if (average >= 60) return 'B';
+  if (average >= 50) return 'C';
+  if (average >= 40) return 'D';
+  return 'F';
 }
