@@ -48,3 +48,90 @@ IS325-Dart-Assignment-Group-02
 | 10 | LUHOMOKA SAMWEL KAGOMA | 34397/T.2024 |
 | 11 | BARAKA JEREMIAH NSAGE | 32668/T.2024 |
 | 12 | THOMAS REVOCATUS MBUYA | 33422/T.2024 |
+
+## Questions Covered
+
+### Question 1
+Student examination results program that:
+- Stores a student's name, registration number and age.
+- Stores marks obtained in five subjects.
+- Calculates total and average marks.
+- Displays the grade and the final result (PASS or FAIL).
+
+### Question 2
+Even and odd number program that:
+- Accepts a number from the user.
+- Checks whether the number is even or odd.
+- Displays all even numbers between 1 and 100 using a loop.
+
+### Question 3
+Program that uses functions to perform:
+- Addition
+- Subtraction
+- Multiplication
+- Division (with a check for division by zero)
+
+### Question 4
+Program that uses a List to:
+- Store the names of ten students.
+- Display all student names.
+- Search for a particular student.
+- Sort the names alphabetically.
+
+### Question 5
+Object-Oriented Programming program using:
+- A `Student` class with name, registration number, age and course
+- A constructor
+- A method to display student information
+- Five student objects
+
+## Requirements
+
+- Dart SDK installed
+- Code editor (VS Code recommended)
+
+## Running the Programs
+
+Open a terminal, move into any question folder and run:
+
+```bash
+dart run main.dart
+```
+
+Example:
+
+```bash
+cd question_1
+dart run main.dart
+```
+
+Question 2 asks you to enter a number before it prints the results.
+
+## Learning Outcomes
+
+This assignment demonstrates our understanding of:
+
+- Variables and Data Types
+- Arithmetic Operations
+- Conditional Statements
+- Loops
+- Functions
+- Lists
+- Searching and Sorting
+- Classes and Objects
+- Constructors and Methods
+
+## Repository
+
+Repository Name:
+
+```text
+IS325-Dart-Assignment-Group-02
+```
+
+## Authors
+
+Group 02 - IS325 Mobile Application Development
+
+Ardhi University
+Academic Year 2026/2027
