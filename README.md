@@ -1,41 +1,50 @@
-# IS325 Dart Assignment - Group 02
+# IS325 Dart Assignment
 
-IS 325: Mobile Application Development, group assignment.
+## Course
+IS325: Mobile Application Development
+
+## Group Number
+Group 02
+
+## Assignment Description
+This repository contains our solutions to the IS325 Dart programming group assignment. The programs cover core Dart concepts: variables, data types, conditions, loops, functions, lists, searching, sorting, classes, objects, constructors and methods.
+
+## Repository Structure
+
+```text
+IS325-Dart-Assignment-Group-02
+│
+├── README.md
+│
+├── question_1
+│   └── main.dart
+│
+├── question_2
+│   └── main.dart
+│
+├── question_3
+│   └── main.dart
+│
+├── question_4
+│   └── main.dart
+│
+└── question_5
+    └── main.dart
+```
 
 ## Group Members
 
-| S/N | Full Name | Registration Number |
-|-----|-----------|---------------------|
-| 1 | Uminaima Ally Ramadhani | 32902/T.2024 |
-| 2 | Suleimani Maulid Madeni | 32615/T.2024 |
-| 3 | Emmanuel Peter John | 33814/T.2024 |
-| 4 | Denisi Valence Mbuya | 34306/T.2024 |
-| 5 | Witnes Pasaka Samson | 33589/T.2024 |
-| 6 | Baraka Samwel John | 34419/T.2024 |
-| 7 | Gloria Fabian Saye | 32875/T.2024 |
-| 8 | Jonathan Erenest Sakafu | 32848/T.2024 |
-| 9 | Brayan Simon Mtemi | 32806/T.2024 |
-| 10 | Luhomoka Samwel Kagoma | 34397/T.2024 |
-| 11 | Baraka Jeremiah Nsage | 32668/T.2024 |
-| 12 | Thomas Revocatus Mbuya | 33422/T.2024 |
-
-## Questions
-
-| Folder | What it does |
-|--------|--------------|
-| `question_1` | Student marks in five subjects: total, average, grade and result |
-| `question_2` | Checks if a number is even or odd, then lists even numbers from 1 to 100 |
-| `question_3` | Add, subtract, multiply and divide using functions |
-| `question_4` | Ten student names in a list: display, search and sort |
-| `question_5` | `Student` class with a constructor and a display method |
-
-## Running the Programs
-
-You need the [Dart SDK](https://dart.dev/get-dart) installed.
-
-```bash
-cd question_1
-dart run main.dart
-```
-
-Do the same for `question_2` to `question_5`. Question 2 asks you to type a number first.
+| No. | Name | Registration Number |
+|-----|------|---------------------|
+| 1 | UMINAIMA ALLY RAMADHANI | 32902/T.2024 |
+| 2 | SULEIMANI MAULID MADENI | 32615/T.2024 |
+| 3 | EMMANUEL PETER JOHN | 33814/T.2024 |
+| 4 | DENISI VALENCE MBUYA | 34306/T.2024 |
+| 5 | WITNES PASAKA SAMSON | 33589/T.2024 |
+| 6 | BARAKA SAMWEL JOHN | 34419/T.2024 |
+| 7 | GLORIA FABIAN SAYE | 32875/T.2024 |
+| 8 | JONATHAN ERENEST SAKAFU | 32848/T.2024 |
+| 9 | BRAYAN SIMON MTEMI | 32806/T.2024 |
+| 10 | LUHOMOKA SAMWEL KAGOMA | 34397/T.2024 |
+| 11 | BARAKA JEREMIAH NSAGE | 32668/T.2024 |
+| 12 | THOMAS REVOCATUS MBUYA | 33422/T.2024 |
