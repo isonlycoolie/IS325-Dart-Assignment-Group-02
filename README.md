@@ -17,6 +17,7 @@ IS 325: Mobile Application Development, group assignment.
 | 9 | Brayan Simon Mtemi | 32806/T.2024 |
 | 10 | Luhomoka Samwel Kagoma | 34397/T.2024 |
 | 11 | Baraka Jeremiah Nsage | 32668/T.2024 |
+| 12 | Thomas Revocatus Mbuya | 33422/T.2024 |
 
 ## Questions
 
