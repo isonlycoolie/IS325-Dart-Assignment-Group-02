@@ -21,6 +21,14 @@ void main() {
   search(students, 'Jonathan');
   search(students, 'Peter');
 
+  // sort a copy so the original order is kept
+  List<String> sorted = List.of(students)..sort();
+
+  print('');
+  print('Sorted alphabetically:');
+  for (String name in sorted) {
+    print(name);
+  }
 }
 
 void search(List<String> students, String name) {
